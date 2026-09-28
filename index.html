@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="EMBA — Fabricación e industria de artículos de madera en Chañar Ladeado, Santa Fe. Escaleras, mesas y sillas plegables, caballetes."
+    />
+    <title>EMBA | Artículos de madera — Chañar Ladeado, Santa Fe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Ir al contenido</a>
+
+    <header class="site-header site-header--over-dark">
+      <div class="wrap header-inner">
+        <a class="logo" href="index.html#inicio" aria-label="EMBA — inicio">
+          <img src="images/logo.svg" alt="EMBA" class="logo-image" />
+          <span class="logo-text visually-hidden">EMBA</span>
+        </a>
+        <nav class="nav" aria-label="Principal">
+          <a href="#productos">Productos</a>
+          <a href="#nosotros">Nosotros</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-mobile"
+        >
+          Menú
+        </button>
+      </div>
+      <nav id="nav-mobile" class="nav-mobile" hidden aria-label="Menú móvil">
+        <a href="#productos">Productos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <section id="inicio" class="hero hero--carousel" aria-label="Presentación">
+        <div class="hero-carousel" data-carousel data-interval="5500">
+          <ul class="hero-slides">
+            <li class="hero-slide is-active">
+              <picture>
+                <source srcset="images/escalera-simple.jpg" type="image/jpeg" />
+                <img src="images/escalera-simple.svg" alt="" />
+              </picture>
+              <span class="hero-slide-caption">Escaleras de madera</span>
+            </li>
+            <li class="hero-slide">
+              <picture>
+                <source srcset="images/escalera-doble.jpg" type="image/jpeg" />
+                <img src="images/escalera-doble.svg" alt="" />
+              </picture>
+              <span class="hero-slide-caption">Escalera doble</span>
+            </li>
+            <li class="hero-slide">
+              <picture>
+                <source srcset="images/mesa-plegable.jpg" type="image/jpeg" />
+                <img src="images/mesa-plegable.svg" alt="" />
+              </picture>
+              <span class="hero-slide-caption">Mesas plegables</span>
+            </li>
+            <li class="hero-slide">
+              <picture>
+                <source srcset="images/silla-plegable.jpg" type="image/jpeg" />
+                <img src="images/silla-plegable.svg" alt="" />
+              </picture>
+              <span class="hero-slide-caption">Sillas plegables</span>
+            </li>
+            <li class="hero-slide">
+              <picture>
+                <source srcset="images/caballete.jpg" type="image/jpeg" />
+                <img src="images/caballete.svg" alt="" />
+              </picture>
+              <span class="hero-slide-caption">Caballetes</span>
+            </li>
+            <li class="hero-slide">
+              <picture>
+                <source srcset="images/escalera-pintor.jpg" type="image/jpeg" />
+                <img src="images/escalera-pintor.svg" alt="" />
+              </picture>
+              <span class="hero-slide-caption">Escalera de pintor</span>
+            </li>
+          </ul>
+          <div class="hero-carousel-shade" aria-hidden="true"></div>
+          <div class="wrap hero-carousel-content">
+            <p class="hero-eyebrow">Chañar Ladeado · Provincia de Santa Fe</p>
+            <h1>Fabricación e industria de artículos de madera</h1>
+            <p class="hero-lead">
+              Mobiliario, escaleras y piezas para el hogar, el comercio y la
+              construcción. Calidad de taller, ahora también en la web.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#productos">Ver líneas de productos</a>
+              <a class="btn btn-ghost btn-ghost--light" href="#contacto">Consultas</a>
+            </div>
+          </div>
+          <div class="hero-carousel-dots" role="tablist" aria-label="Imágenes del banner"></div>
+        </div>
+      </section>
+
+      <section id="productos" class="section lines-section">
+        <div class="wrap">
+          <header class="lines-head">
+            <p class="lines-eyebrow">Nuestros productos</p>
+            <h2>Conozca nuestras líneas de productos</h2>
+            <p>
+              Elegí una línea para ver modelos, medidas, maderas y fotos. Cada
+              tarjeta abre la página de ese producto.
+            </p>
+          </header>
+          <div class="line-grid line-grid--home">
+            <a class="line-tile line-tile--tall" href="productos/escaleras.html">
+              <picture>
+                <source srcset="images/escalera-doble.jpg" type="image/jpeg" />
+                <img src="images/escalera-doble.svg" alt="" width="600" height="600" loading="lazy" />
+              </picture>
+              <span class="line-tile-label">Escaleras</span>
+            </a>
+            <a class="line-tile" href="productos/mesa-plegable.html">
+              <picture>
+                <source srcset="images/mesa-plegable.jpg" type="image/jpeg" />
+                <img src="images/mesa-plegable.svg" alt="" width="600" height="600" loading="lazy" />
+              </picture>
+              <span class="line-tile-label">Mesas plegables</span>
+            </a>
+            <a class="line-tile" href="productos/silla-plegable.html">
+              <picture>
+                <source srcset="images/silla-plegable.jpg" type="image/jpeg" />
+                <img src="images/silla-plegable.svg" alt="" width="600" height="600" loading="lazy" />
+              </picture>
+              <span class="line-tile-label">Sillas plegables</span>
+            </a>
+            <a class="line-tile line-tile--wide" href="productos/caballetes.html">
+              <picture>
+                <source srcset="images/caballete.jpg" type="image/jpeg" />
+                <img src="images/caballete.svg" alt="" width="900" height="450" loading="lazy" />
+              </picture>
+              <span class="line-tile-label">Caballetes</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="nosotros" class="section about">
+        <div class="wrap about-grid">
+          <div class="about-text">
+            <h2>Quiénes somos</h2>
+            <p>
+              <strong>EMBA</strong> es un taller e industria maderera con base en
+              <strong>Chañar Ladeado</strong>, en el corazón de la Provincia de
+              Santa Fe. Nuestro objetivo es ofrecer piezas sólidas, funcionales y
+              hechas para durar, combinando procesos industriales con el criterio
+              de quien conoce el material.
+            </p>
+            <p>
+              En el sitio podés recorrer cada línea de producto, conocer medidas y
+              maderas, y contactarnos para cotizaciones o pedidos a medida.
+            </p>
+          </div>
+          <ul class="about-stats" aria-label="Aspectos destacados">
+            <li>
+              <span class="stat-label">Ubicación</span>
+              <span class="stat-value">Santa Fe, Argentina</span>
+            </li>
+            <li>
+              <span class="stat-label">Enfoque</span>
+              <span class="stat-value">Madera y carpintería</span>
+            </li>
+            <li>
+              <span class="stat-label">Atención</span>
+              <span class="stat-value">Consultas y pedidos</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section cta-band">
+        <div class="wrap cta-inner">
+          <h2>Presencia online, mismo compromiso en el taller</h2>
+          <p>
+            Si buscás un proveedor de madera en la zona o querés cotizar un
+            pedido, escribinos o llamanos. Estamos en Chañar Ladeado para
+            atenderte.
+          </p>
+        </div>
+      </section>
+
+      <section id="contacto" class="section contact">
+        <div class="wrap contact-grid">
+          <div>
+            <h2>Contacto y ubicación</h2>
+            <p>
+              Para cotizaciones, pedidos o información sobre productos, comunicate
+              por teléfono, WhatsApp o correo. También podés visitarnos en Chañar
+              Ladeado.
+            </p>
+            <address class="contact-block">
+              <strong>EMBA</strong><br />
+              Fabricación e industria de artículos de madera<br />
+              Chañar Ladeado<br />
+              Provincia de Santa Fe<br />
+              Argentina
+            </address>
+            <ul class="contact-links">
+              <li>
+                <span class="contact-label">Teléfono / WhatsApp</span>
+                <a href="tel:+540000000000">+54 9 … (actualizar)</a>
+              </li>
+              <li>
+                <span class="contact-label">Correo</span>
+                <a href="mailto:contacto@emba.com.ar">contacto@emba.com.ar (ejemplo)</a>
+              </li>
+            </ul>
+          </div>
+          <div class="map-placeholder" aria-label="Mapa — Chañar Ladeado, Santa Fe">
+            <p>Chañar Ladeado, Santa Fe</p>
+            <a
+              class="map-link"
+              href="https://www.google.com/maps/search/Cha%C3%B1ar+Ladeado,+Santa+Fe,+Argentina"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ver en Google Maps →
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>© <span id="year"></span> EMBA — Artículos de madera</p>
+        <p class="footer-loc">Chañar Ladeado, Provincia de Santa Fe</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
