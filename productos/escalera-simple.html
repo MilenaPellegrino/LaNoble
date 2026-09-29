@@ -16,18 +16,31 @@
       <div class="wrap header-inner">
         <a class="logo" href="../index.html" aria-label="EMBA — inicio">
           <span class="logo-mark" aria-hidden="true"></span>
-          <span class="logo-text">EMBA</span>
+          <span class="logo-text visually-hidden">EMBA</span>
         </a>
         <nav class="nav" aria-label="Principal">
-          <a href="../index.html#productos">Productos</a>
+          <div class="nav-dropdown">
+            <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="productos-menu">Productos <span aria-hidden="true">⌄</span></button>
+            <div class="nav-dropdown-menu" id="productos-menu" hidden>
+              <a href="escaleras.html">Escaleras</a>
+              <a href="mesa-plegable.html">Mesas plegables</a>
+              <a href="silla-plegable.html">Sillas plegables</a>
+              <a href="caballetes.html">Caballetes</a>
+              <a href="tablones.html">Tablones</a>
+            </div>
+          </div>
           <a href="../index.html#nosotros">Nosotros</a>
+          <a href="../catalogo.html">Catálogo</a>
           <a href="../index.html#contacto">Contacto</a>
         </nav>
         <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-mobile">Menú</button>
       </div>
       <nav id="nav-mobile" class="nav-mobile" hidden aria-label="Menú móvil">
-        <a href="../index.html#productos">Productos</a>
+        <details class="mobile-products"><summary>Productos</summary>
+          <a href="escaleras.html">Escaleras</a><a href="mesa-plegable.html">Mesas plegables</a><a href="silla-plegable.html">Sillas plegables</a><a href="caballetes.html">Caballetes</a><a href="tablones.html">Tablones</a>
+        </details>
         <a href="../index.html#nosotros">Nosotros</a>
+        <a href="../catalogo.html">Catálogo</a>
         <a href="../index.html#contacto">Contacto</a>
       </nav>
     </header>

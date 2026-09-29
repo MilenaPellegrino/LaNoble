@@ -14,6 +14,8 @@ Abrí [http://localhost:8080](http://localhost:8080) en el navegador.
 
 También podés abrir `index.html` directamente en el navegador.
 
+El catálogo para compartir está en [`catalogo.html`](catalogo.html). Desde esa página se puede recorrer cada línea de productos o imprimirla / guardarla como PDF. Para compartirlo con clientes por un enlace público, publicá el sitio en un hosting estático y compartí la dirección terminada en `/catalogo.html`.
+
 ## Personalizar
 
 1. **Contacto** — En `index.html`, sección `#contacto`, actualizá teléfono, WhatsApp y correo.

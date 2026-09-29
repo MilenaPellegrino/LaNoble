@@ -5,6 +5,29 @@ if (yearEl) {
 
 const toggle = document.querySelector(".nav-toggle");
 const mobileNav = document.getElementById("nav-mobile");
+const productToggle = document.querySelector(".nav-dropdown-toggle");
+const productMenu = document.querySelector(".nav-dropdown-menu");
+
+if (productToggle && productMenu) {
+  productToggle.addEventListener("click", () => {
+    const open = productToggle.getAttribute("aria-expanded") === "true";
+    productToggle.setAttribute("aria-expanded", String(!open));
+    productMenu.hidden = open;
+  });
+  document.addEventListener("click", (event) => {
+    if (!event.target.closest(".nav-dropdown")) {
+      productToggle.setAttribute("aria-expanded", "false");
+      productMenu.hidden = true;
+    }
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      productToggle.setAttribute("aria-expanded", "false");
+      productMenu.hidden = true;
+      productToggle.focus();
+    }
+  });
+}
 
 if (toggle && mobileNav) {
   toggle.addEventListener("click", () => {

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Catálogo online de EMBA: escaleras, mesas y sillas plegables, caballetes y tablones de madera." />
+    <title>Catálogo | EMBA Industria Argentina</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Ir al contenido</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="logo" href="index.html" aria-label="EMBA — inicio">
+          <img src="images/logo.jpg" alt="Logo de EMBA Industria Argentina" class="logo-image" />
+          <span class="logo-text visually-hidden">EMBA</span>
+        </a>
+        <nav class="nav" aria-label="Principal">
+          <div class="nav-dropdown">
+            <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="productos-menu">Productos <span aria-hidden="true">⌄</span></button>
+            <div class="nav-dropdown-menu" id="productos-menu" hidden>
+              <a href="productos/escaleras.html">Escaleras</a>
+              <a href="productos/mesa-plegable.html">Mesas plegables</a>
+              <a href="productos/silla-plegable.html">Sillas plegables</a>
+              <a href="productos/caballetes.html">Caballetes</a>
+              <a href="productos/tablones.html">Tablones</a>
+            </div>
+          </div>
+          <a href="index.html#nosotros">Nosotros</a>
+          <a href="catalogo.html" aria-current="page">Catálogo</a>
+          <a href="index.html#contacto">Contacto</a>
+        </nav>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-mobile">Menú</button>
+      </div>
+      <nav id="nav-mobile" class="nav-mobile" hidden aria-label="Menú móvil">
+        <details class="mobile-products"><summary>Productos</summary>
+          <a href="productos/escaleras.html">Escaleras</a><a href="productos/mesa-plegable.html">Mesas plegables</a><a href="productos/silla-plegable.html">Sillas plegables</a><a href="productos/caballetes.html">Caballetes</a><a href="productos/tablones.html">Tablones</a>
+        </details>
+        <a href="index.html#nosotros">Nosotros</a>
+        <a href="catalogo.html" aria-current="page">Catálogo</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <main id="contenido" class="page-main catalog-page">
+      <section class="wrap catalog-intro">
+        <p class="lines-eyebrow">EMBA · Chañar Ladeado, Santa Fe</p>
+        <h1>Catálogo de productos</h1>
+        <p class="page-lead">Conocé nuestras líneas de artículos de madera. Entrá a cada ficha para ver fotos y detalles, o contactanos para consultar disponibilidad y cotización.</p>
+        <button class="btn btn-ghost print-catalog" type="button" onclick="window.print()">Imprimir o guardar como PDF</button>
+      </section>
+
+      <section class="wrap catalog-grid" aria-label="Líneas de productos">
+        <article class="catalog-card">
+          <a class="catalog-card-image" href="productos/escaleras.html"><img src="images/escalera-doble.png" alt="Escalera doble de madera" loading="lazy" /></a>
+          <div class="catalog-card-content"><p class="catalog-kicker">Línea</p><h2>Escaleras</h2><p>Modelos simple, doble y de pintor.</p><a class="text-link" href="productos/escaleras.html">Ver modelos y detalles →</a></div>
+        </article>
+        <article class="catalog-card">
+          <a class="catalog-card-image" href="productos/mesa-plegable.html"><img src="images/mesa2-fondo-blanco.jpg" alt="Mesa plegable de madera" loading="lazy" /></a>
+          <div class="catalog-card-content"><p class="catalog-kicker">Línea</p><h2>Mesas plegables</h2><p>Prácticas para el hogar, eventos y espacios de trabajo.</p><a class="text-link" href="productos/mesa-plegable.html">Ver ficha del producto →</a></div>
+        </article>
+        <article class="catalog-card">
+          <a class="catalog-card-image" href="productos/silla-plegable.html"><img src="images/silla-fondo-blanco.jpg" alt="Silla plegable de madera" loading="lazy" /></a>
+          <div class="catalog-card-content"><p class="catalog-kicker">Línea</p><h2>Sillas plegables</h2><p>Se guardan fácilmente y acompañan nuestras mesas.</p><a class="text-link" href="productos/silla-plegable.html">Ver ficha del producto →</a></div>
+        </article>
+        <article class="catalog-card">
+          <a class="catalog-card-image" href="productos/caballetes.html"><img src="images/caballete-fondo-blanco.jpg" alt="Caballete de madera" loading="lazy" /></a>
+          <div class="catalog-card-content"><p class="catalog-kicker">Línea</p><h2>Caballetes</h2><p>Apoyo para taller, obra y carpintería.</p><a class="text-link" href="productos/caballetes.html">Ver ficha del producto →</a></div>
+        </article>
+        <article class="catalog-card">
+          <a class="catalog-card-image" href="productos/tablones.html"><img src="images/camion-con-maderas.jpg" alt="Maderas y tablones preparados para traslado" loading="lazy" /></a>
+          <div class="catalog-card-content"><p class="catalog-kicker">Línea</p><h2>Tablones</h2><p>Consultanos por opciones y medidas disponibles.</p><a class="text-link" href="productos/tablones.html">Ver ficha del producto →</a></div>
+        </article>
+      </section>
+
+      <section class="catalog-contact">
+        <div class="wrap catalog-contact-inner"><div><p class="catalog-kicker">¿Buscás un producto?</p><h2>Hablemos de tu pedido</h2><p>Escribinos para consultar medidas, disponibilidad y cotizaciones.</p></div><a class="btn btn-primary" href="index.html#contacto">Contactar a EMBA</a></div>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="wrap footer-inner"><p>© <span id="year"></span> EMBA — Artículos de madera</p><p class="footer-loc">Chañar Ladeado, Provincia de Santa Fe</p></div></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
