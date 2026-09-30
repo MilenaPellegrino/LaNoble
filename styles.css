@@ -845,6 +845,61 @@ a:hover {
   text-shadow: 0 2px 16px rgba(0, 0, 0, 0.35);
 }
 
+/* Product photos on the stair page keep their full shape on a white field. */
+.line-tile--product {
+  background: #fff;
+}
+
+.line-tile--product picture {
+  position: absolute;
+  inset: 0;
+}
+
+.line-tile--product img {
+  object-fit: contain;
+  padding: 0.75rem;
+}
+
+.line-tile--product::after {
+  background: transparent;
+}
+
+.line-tile--product .line-tile-label {
+  inset: auto 0 0;
+  min-height: 3.5rem;
+  background: rgba(255, 255, 255, 0.88);
+  color: var(--color-text);
+  text-shadow: none;
+}
+
+.line-tile--product:hover::after,
+.line-tile--product:focus-visible::after {
+  background: transparent;
+}
+
+.line-tile--home-product {
+  background: #fff;
+}
+
+.line-tile--home-product picture {
+  position: absolute;
+  inset: 0;
+}
+
+.line-tile--home-product img {
+  object-fit: contain;
+  padding: 0.75rem;
+}
+
+.line-tile--home-product::after {
+  background: rgba(44, 32, 22, 0.48);
+}
+
+.line-tile--home-product:hover::after,
+.line-tile--home-product:focus-visible::after {
+  background: rgba(44, 32, 22, 0.32);
+}
+
 .line-grid--home {
   grid-template-columns: 1fr;
 }
@@ -861,11 +916,6 @@ a:hover {
 
   .line-grid--three {
     grid-template-columns: repeat(2, 1fr);
-  }
-
-  .line-tile--wide {
-    grid-column: span 2;
-    aspect-ratio: 21 / 9;
   }
 
   .line-grid--home .line-tile--tall {
@@ -886,14 +936,26 @@ a:hover {
     grid-row: 1 / span 2;
   }
 
-  /* Fuerza el tile 'tablones' a la columna derecha en pantallas grandes */
-  .line-grid--home .line-tile--right {
-    grid-column: 4;
-    grid-row: 1 / span 2;
+  .line-grid--home .line-tile--center-top {
+    grid-column: 2 / span 2;
+    grid-row: 1;
+    aspect-ratio: auto;
   }
 
-  .line-grid--home .line-tile--wide {
+  .line-grid--home .line-tile--center-bottom {
     grid-column: 2 / span 2;
+    grid-row: 2;
+    aspect-ratio: auto;
+  }
+
+  .line-grid--home .line-tile--right-top {
+    grid-column: 4;
+    grid-row: 1;
+    aspect-ratio: auto;
+  }
+
+  .line-grid--home .line-tile--right-bottom {
+    grid-column: 4;
     grid-row: 2;
     aspect-ratio: auto;
   }
@@ -1060,6 +1122,25 @@ a:hover {
   aspect-ratio: 4 / 3;
   object-fit: cover;
   display: block;
+}
+
+.product-detail--escalera-simple .detail-gallery-main img,
+.product-detail--escalera-simple .detail-gallery-thumbs img,
+.product-detail--escalera-doble .detail-gallery-main img,
+.product-detail--escalera-doble .detail-gallery-thumbs img,
+.product-detail--escalera-pintor .detail-gallery-main img,
+.product-detail--escalera-pintor .detail-gallery-thumbs img,
+.product-detail--silla-plegable .detail-gallery-main img,
+.product-detail--silla-plegable .detail-gallery-thumbs img,
+.product-detail--mesa-plegable .detail-gallery-main img,
+.product-detail--mesa-plegable .detail-gallery-thumbs img,
+.product-detail--caballetes .detail-gallery-main img,
+.product-detail--caballetes .detail-gallery-thumbs img,
+.product-detail--tablones .detail-gallery-main img,
+.product-detail--tablones .detail-gallery-thumbs img {
+  object-fit: contain;
+  padding: 0.75rem;
+  background: #fff;
 }
 
 .detail-gallery-thumbs {
