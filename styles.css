@@ -1122,6 +1122,12 @@ a:hover {
   aspect-ratio: 4 / 3;
   object-fit: cover;
   display: block;
+  cursor: zoom-in;
+  transition: transform 0.3s ease;
+}
+
+.detail-gallery-main:hover img {
+  transform: scale(1.06);
 }
 
 .product-detail--escalera-simple .detail-gallery-main img,
@@ -1164,6 +1170,65 @@ a:hover {
   aspect-ratio: 4 / 3;
   object-fit: cover;
   display: block;
+}
+
+.detail-gallery-thumbs li {
+  cursor: pointer;
+}
+
+.product-lightbox {
+  width: min(94vw, 1100px);
+  max-width: none;
+  max-height: 92vh;
+  padding: 3.5rem 4.5rem 1rem;
+  border: 0;
+  border-radius: var(--radius);
+  background: #fff;
+  color: var(--color-text);
+}
+
+.product-lightbox::backdrop {
+  background: rgba(20, 17, 14, 0.86);
+}
+
+.product-lightbox img {
+  display: block;
+  width: 100%;
+  height: min(76vh, 760px);
+  object-fit: contain;
+}
+
+.product-lightbox-caption {
+  margin: 0.5rem 0 0;
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+.product-lightbox button {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.94);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.product-lightbox-close { top: 0.5rem; right: 0.5rem; }
+.product-lightbox-prev { top: 50%; left: 0.75rem; transform: translateY(-50%); }
+.product-lightbox-next { top: 50%; right: 0.75rem; transform: translateY(-50%); }
+.product-lightbox button:focus-visible { outline: 3px solid var(--color-accent); }
+
+@media (max-width: 600px) {
+  .product-lightbox { width: 100vw; max-height: 100vh; padding: 3.5rem 0.5rem 1rem; border-radius: 0; }
+  .product-lightbox img { height: 78vh; }
+  .product-lightbox-prev { left: 0.25rem; }
+  .product-lightbox-next { right: 0.25rem; }
 }
 
 .detail-thumb-placeholder {
