@@ -356,6 +356,10 @@ a:hover {
   color: var(--color-text-muted);
 }
 
+.wholesale-badge {
+  font-weight: 700;
+}
+
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
@@ -959,19 +963,19 @@ a:hover {
   gap: 4px;
 }
 
+.line-grid--two {
+  grid-template-columns: 1fr;
+  gap: 4px;
+}
+
 @media (min-width: 640px) {
   .line-grid--home {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .line-grid--three {
+  .line-grid--three,
+  .line-grid--two {
     grid-template-columns: repeat(2, 1fr);
-  }
-
-  .line-grid--home .line-tile--tall {
-    grid-row: span 2;
-    aspect-ratio: auto;
-    min-height: 100%;
   }
 }
 
@@ -981,9 +985,16 @@ a:hover {
     grid-template-rows: repeat(2, minmax(180px, 220px));
   }
 
-  .line-grid--home .line-tile--tall {
+  .line-grid--home .line-tile--left-top {
     grid-column: 1;
-    grid-row: 1 / span 2;
+    grid-row: 1;
+    aspect-ratio: auto;
+  }
+
+  .line-grid--home .line-tile--left-bottom {
+    grid-column: 1;
+    grid-row: 2;
+    aspect-ratio: auto;
   }
 
   .line-grid--home .line-tile--center-top {
@@ -1044,14 +1055,37 @@ a:hover {
 .catalog-contact-inner > div > p:last-child { margin: 0; color: var(--color-text-muted); }
 @media (min-width: 620px) { .catalog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 980px) { .catalog-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+.print-catalog-sheet { display: none; }
+
 @media print {
-  @page { margin: 0; }
-  .site-header, .skip-link, .print-catalog, .catalog-contact, .site-footer { display: none !important; }
-  .catalog-page { padding: 12mm; }
-  .catalog-grid { grid-template-columns: repeat(2, 1fr); gap: .6cm; }
-  .catalog-card { break-inside: avoid; box-shadow: none; }
-  .catalog-card-image { aspect-ratio: 4 / 2.5; }
-  .catalog-intro { padding: 0 0 1cm; }
+  @page { size: A4; margin: 0 12mm; }
+  .site-header, .skip-link, .print-catalog, .catalog-intro, .catalog-grid, .catalog-contact, .site-footer { display: none !important; }
+  .catalog-page { padding: 0; }
+  .print-catalog-sheet { display: block; }
+  .print-page { padding: 8mm 0; break-after: page; }
+  .print-page:last-child { break-after: auto; }
+  .print-header { display: flex; align-items: center; gap: 5mm; margin-bottom: 6mm; padding-bottom: 4mm; border-bottom: 2px solid var(--color-wood); }
+  .print-logo { width: 22mm; height: 22mm; object-fit: contain; }
+  .print-brand { margin: 0; font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; }
+  .print-tagline { margin: 1mm 0; font-size: .78rem; color: var(--color-text-muted); }
+  .print-header h1 { margin: 0; font-family: var(--font-display); font-size: 1.3rem; font-weight: 600; }
+  .print-location { margin: 1mm 0 0; font-size: .78rem; color: var(--color-text-muted); }
+  .print-products { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4mm 6mm; }
+  .print-product { break-inside: avoid; overflow: hidden; border: 1px solid var(--color-border); border-radius: 2mm; }
+  .print-product > img { display: block; width: 100%; height: 52mm; object-fit: contain; padding: 3mm; border-bottom: 1px solid var(--color-border); }
+  .print-product-info { padding: 3mm 4mm 4mm; }
+  .print-product-info h2 { margin: 0 0 2mm; font-family: var(--font-display); font-size: 1rem; font-weight: 600; }
+  .print-specs { margin: 0; font-size: .74rem; }
+  .print-specs div { display: grid; grid-template-columns: 30mm 1fr; gap: 2mm; padding: 1mm 0; border-bottom: 1px dotted var(--color-border); }
+  .print-specs div:last-child { border-bottom: 0; }
+  .print-specs dt { font-size: .64rem; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; color: var(--color-accent); }
+  .print-specs dd { margin: 0; color: var(--color-text); }
+  .print-contact { display: flex; flex-direction: column; justify-content: center; break-inside: avoid; padding: 6mm; border: 1px solid var(--color-border); border-top: 2mm solid var(--color-wood); border-radius: 2mm; }
+  .print-contact h2 { margin: 0 0 3mm; font-family: var(--font-display); font-size: 1.1rem; font-weight: 600; }
+  .print-contact p { margin: 0 0 1.5mm; font-size: .85rem; line-height: 1.45; }
+  .print-contact p:last-child { margin-bottom: 0; }
+  .print-contact a { color: var(--color-text); text-decoration: none; white-space: nowrap; }
 }
 
 .page-intro {
@@ -1190,6 +1224,8 @@ a:hover {
 .product-detail--silla-plegable .detail-gallery-thumbs img,
 .product-detail--mesa-plegable .detail-gallery-main img,
 .product-detail--mesa-plegable .detail-gallery-thumbs img,
+.product-detail--mesa-tapa-ranurada .detail-gallery-main img,
+.product-detail--mesa-tapa-ranurada .detail-gallery-thumbs img,
 .product-detail--caballetes .detail-gallery-main img,
 .product-detail--caballetes .detail-gallery-thumbs img,
 .product-detail--tablones .detail-gallery-main img,
